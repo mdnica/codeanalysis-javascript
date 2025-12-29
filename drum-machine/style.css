@@ -1,0 +1,31 @@
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#drum-machine {
+  text-align: center;
+}
+
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.drum-pad {
+  background: #444;
+  padding: 30px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.drum-pad:active {
+  background: orange;
+}
